@@ -1,47 +1,22 @@
-# INFUTURE SOLUTIONS — Website 2027 (green identity)
+# INFUTURE SOLUTIONS – V7 Green Classic – Corrected
 
-Финална коригирана версия с новото зелено-сребристо лого, светъл мобилен дизайн, актуализирани 10 сервизни направления, контактна форма и страница за поверителност. Публично местоположение: София, България; точен физически адрес не се показва.
+Коригирана версия: класическо компактно оформление с IF+ wordmark, светъл хедър и зелена идентичност. Съдържа одобрения пълен обхват от 10 сервизни направления.
 
-## Съдържание
-- `index.html` — начална страница и сервизен обхват
-- `privacy.html` — информация за обработването на лични данни
-- `styles.css` — адаптивен дизайн
-- `app.js` — мобилна навигация, контактна форма и проверка на размера на файла
-- `functions/api/contact.js` — Cloudflare Pages Function за контактната форма
-- `assets/logo-infuturesolutions.png` — ново зелено-сребристо лого
-- `assets/favicon.svg` — favicon
-- `_headers`, `robots.txt`, `sitemap.xml` — настройки
+## Deploy
+- GitHub repository: infuture-2027-website, branch main
+- Cloudflare Pages project: infuture-2027-website
+- Root directory: `.`
+- Keep `functions/api/contact.js` in place.
 
-## Публично местоположение
-На началната страница и в структурираното описание е посочено София, България. Не е добавян уличен адрес или точка на карта.
-
-## Публикуване
-Проектът е предназначен за Cloudflare Pages с Git integration. Build command: празно. Build output directory: `.`. Папката `functions/api/` трябва да остане в root. Първо публикувай и тествай `*.pages.dev`. Не променяй DNS или основния домейн, докато Preview не бъде одобрен.
-
-## Контактна форма
-Нужни са Cloudflare Pages environment variables:
-- `RESEND_API_KEY`
+## Required Cloudflare Pages variables
+- `RESEND_API_KEY` (Secret)
 - `CONTACT_TO` = `infuturebg@gmail.com`
-- `CONTACT_FROM` = потвърден sender в Resend
+- `CONTACT_FROM` = verified sender address in Resend, e.g. `INFUTURE SOLUTIONS <contact@infuturebg.com>` only after sender/domain verification.
 
-Полето за обратна връзка приема телефон или имейл. `reply_to` се изпраща към Resend само когато стойността е валиден имейл; телефонният номер остава в съдържанието на съобщението. Поддържат се JPG, PNG, WEBP и PDF до 8 MB.
+Do not change DNS or connect the production domain as part of this preview deployment. Test the Pages preview and contact form first.
 
-## Важно преди публично публикуване
-Страницата `privacy.html` е подготвен информационен текст. Преди production публикуване трябва да се добавят/потвърдят официалният регистриран адрес на INFUTURE EOOD и приложимите фактически срокове/доставчици за съхранение и обработване. Проверете текста с юрист или специалист по защита на данните.
-
-## Проверки преди основния домейн
-- Desktop и мобилен изглед в реален Cloudflare Preview
-- Навигация и контактна лента на телефон
-- Телефон, WhatsApp и имейл линкове
-- Контактна форма с телефон и с имейл след настройка на Resend
-- Тест на прикачени файлове и отказ при файл над 8 MB
-- Всички 10 сервизни направления и техните ограничения
-
-## Защита и задължителни настройки преди публично пускане
-
-- Добавени са проверки за размер на заявката, допустим MIME тип и реален файлов подпис (JPEG/PNG/WEBP/PDF), както и проверка на Origin за основния домейн.
-- Добавени са защитни HTTP headers и Content Security Policy в `_headers`.
-- За ограничаване на автоматизирани/повтарящи се заявки настрой Cloudflare WAF Rate Limiting Rule за `POST /api/contact` (например праг 5 заявки за 10 минути от един IP, с блокиране/предизвикателство за 10 минути). Провери прага спрямо реалната употреба; тази защита се конфигурира в Cloudflare Dashboard, не само чрез файловете на проекта.
-- В Cloudflare Pages задай `RESEND_API_KEY`, `CONTACT_TO` и `CONTACT_FROM` като secrets/environment variables за Production и Preview, като използваш отделни тестови настройки за Preview.
-- Преди Production потвърди реалното юридическо наименование и адрес на администратора, реалния доставчик на имейл услугата, сроковете за съхранение и останалите факти в `privacy.html`. Текстът е работен проект, а не правно становище.
-- Тествай контактната форма в Preview с реално изпращане, с валиден и невалиден файл, файл над 8 MB, празни полета и мобилен екран. Не изпращай реални клиентски/чувствителни данни при тест.
+## Проверени корекции във V7
+- Съгласието във формата изпраща `privacy_ack`, както очаква API.
+- Header и footer използват еднаква IF+ wordmark идентичност.
+- Мобилната контактна лента използва две равни колони за двата бутона.
+- Мобилните текстове и навигация са прегледани за четимост в CSS.
