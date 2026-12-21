@@ -151,6 +151,10 @@ h1 em{color:var(--green-dark)}
 /* Compact language switch */
 .language-switch{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:36px;padding:0 9px;border:1px solid rgba(20,26,24,.16);border-radius:8px;color:#26332a;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.04em;transition:background .2s,border-color .2s}
 .language-switch:hover{background:#f1f6f1;border-color:#13752c}
+/* B2B section label – 20px */
+.partnerships .section-kicker {
+  font-size: 20px;
+}
 
 
 /* V8: use the official INFuture SOLUTIONS logo in the header */
