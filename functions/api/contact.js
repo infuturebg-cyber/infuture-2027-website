@@ -1,14 +1,19 @@
+
 const MAX_FILE_SIZE = 8 * 1024 * 1024;
 const ALLOWED_TYPES = new Set(["image/jpeg", "image/png", "image/webp", "application/pdf"]);
 const EMAIL_RE = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/;
 const PHONE_RE = /^[+\d][\d\s().-]{5,24}$/;
 const MAX_REQUEST_SIZE = MAX_FILE_SIZE + 128 * 1024;
-const SITE_ORIGIN = "https://infuturebg.com";
+const ALLOWED_ORIGINS = new Set([
+  "https://infuturebg.com",
+  "https://www.infuturebg.com",
+  "https://infuture-2027-website.pages.dev"
+]);
 
 export async function onRequestPost({ request, env }) {
   try {
     const origin = request.headers.get("Origin");
-    if (origin && origin !== SITE_ORIGIN) {
+    if (origin && !ALLOWED_ORIGINS.has(origin)) {
       return json({ error: "Невалидна заявка." }, 403);
     }
     const declaredLength = Number(request.headers.get("Content-Length") || 0);
