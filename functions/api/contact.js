@@ -7,8 +7,11 @@ const MAX_REQUEST_SIZE = MAX_FILE_SIZE + 128 * 1024;
 const ALLOWED_ORIGINS = new Set([
   "https://infuturebg.com",
   "https://www.infuturebg.com",
-  "https://infuture-2027-website.pages.dev"
+  "https://inFuture-2027-website.pages.dev",
+  "https://english-version-preview.infuture-2027-website.pages.dev",
+  "https://f02207fa.infuture-2027-website.pages.dev"
 ]);
+
 
 export async function onRequestPost({ request, env }) {
   try {
