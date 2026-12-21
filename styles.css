@@ -153,7 +153,7 @@ h1 em{color:var(--green-dark)}
 .language-switch:hover{background:#f1f6f1;border-color:#13752c}
 /* B2B section label – 20px */
 .partnerships .section-kicker {
-  font-size: 20px;
+  font-size: 20px !important;
 }
 
 
