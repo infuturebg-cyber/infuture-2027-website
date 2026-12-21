@@ -120,7 +120,7 @@ button:disabled{opacity:.65;cursor:wait}
 }
 
 /* V5: classic compact identity with the updated green palette */
-.brand{gap:10px;min-width:220px}
+.brand{gap:0;min-width:0}
 .brand-mark{width:48px;height:48px;display:flex;align-items:center;justify-content:center;position:relative;border:2px solid var(--green-dark);border-radius:8px;color:#172019;font:800 21px/1 Manrope,sans-serif;letter-spacing:-2px;background:#f7fff7}
 .brand-mark i{font-style:normal;color:var(--green-dark);font-size:23px;margin-left:1px;align-self:flex-start;margin-top:3px}
 .brand-name{display:flex;flex-direction:column;line-height:1.02;color:var(--ink);text-decoration:none}
