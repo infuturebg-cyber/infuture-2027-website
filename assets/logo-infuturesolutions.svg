@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">INFuture Solutions</title><desc id="desc">IN in dark metallic silver, Future in vivid green, green sweeping underline and silver SOLUTIONS.</desc>
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".18" stop-color="#8b8b8b"/><stop offset=".38" stop-color="#d8d8d8"/><stop offset=".58" stop-color="#55585a"/><stop offset=".82" stop-color="#343638"/><stop offset="1" stop-color="#858789"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dff12"/><stop offset=".48" stop-color="#24e900"/><stop offset="1" stop-color="#009d16"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#aeb0b2"/><stop offset="1" stop-color="#f5f5f5"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-15%" width="120%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#shadow)" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-weight="900">
+ <text x="55" y="215" font-size="235" letter-spacing="-17" fill="url(#metal)" stroke="#55585a" stroke-width="2">IN</text>
+ <text x="405" y="215" font-size="190" letter-spacing="-10" fill="url(#green)" stroke="#19bd00" stroke-width="1.5">Future</text>
+</g>
+<path d="M22 254 C115 184 232 197 360 207 C560 222 823 220 1118 209 C1034 236 844 255 610 258 C350 261 166 271 80 310 C34 330 -7 303 22 254Z" fill="url(#green)" stroke="#22d900" stroke-width="2"/>
+<path d="M1080 247 L1153 242 L1183 203 L1200 203 L1165 260 L1095 264Z" fill="url(#green)"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="73" letter-spacing="25" fill="url(#silver)" stroke="#777" stroke-width="1" paint-order="stroke fill"><text x="370" y="365">SOLUTIONS</text></g>
+</svg>
