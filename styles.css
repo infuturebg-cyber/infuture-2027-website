@@ -146,3 +146,9 @@ h1 em{color:var(--green-dark)}
 .footer-brand .brand-mark{background:#f7fff7;color:#172019}
 @media(max-width:900px){.main-nav a{font-size:13px}}
 @media(max-width:680px){.mobile-contact-bar{grid-template-columns:repeat(2,minmax(0,1fr))}.mobile-contact-bar a{font-size:15px;min-height:48px}.hero-points div{font-size:14px}.eyebrow,.section-kicker{font-size:11px}}
+
+/* Approved logo B: display the official transparent PNG without a frame */
+.brand-logo{display:block;width:208px;height:auto;max-height:68px;object-fit:contain;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.footer-logo{width:230px;max-height:76px}
+@media(max-width:900px){.brand-logo{width:180px;max-height:62px}}
+@media(max-width:680px){.brand-logo{width:158px;max-height:58px}.footer-logo{width:190px}}
