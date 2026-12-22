@@ -9,7 +9,9 @@ const ALLOWED_ORIGINS = new Set([
   "https://www.infuturebg.com",
   "https://inFuture-2027-website.pages.dev",
   "https://english-version-preview.infuture-2027-website.pages.dev",
-  "https://f02207fa.infuture-2027-website.pages.dev"
+  "https://f02207fa.infuture-2027-website.pages.dev",
+  "https://seo-infuturebg-brand-search.infuture-2027-website.pages.dev",
+  "https://25d6a989.infuture-2027-website.pages.dev"
 ]);
 
 
