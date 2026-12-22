@@ -23,7 +23,7 @@ export async function onRequestPost({ request, env }) {
       try {
         const url = new URL(origin);
         return url.protocol === "https:" &&
-          /^[a-f0-9]+\\.infuture-2027-website\\.pages\\.dev$/i.test(url.hostname);
+          /^[a-f0-9]+\.infuture-2027-website\.pages\.dev$/i.test(url.hostname);
       } catch {
         return false;
       }
