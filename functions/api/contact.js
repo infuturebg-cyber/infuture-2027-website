@@ -9,14 +9,26 @@ const ALLOWED_ORIGINS = new Set([
   "https://www.infuturebg.com",
   "https://inFuture-2027-website.pages.dev",
   "https://english-version-preview.infuture-2027-website.pages.dev",
-  "https://f02207fa.infuture-2027-website.pages.dev"
+  "https://f02207fa.infuture-2027-website.pages.dev",
+  "https://seo-infuturebg-brand-search.infuture-2027-website.pages.dev",
+  "https://25d6a989.infuture-2027-website.pages.dev"
 ]);
 
 
 export async function onRequestPost({ request, env }) {
   try {
     const origin = request.headers.get("Origin");
-    if (origin && !ALLOWED_ORIGINS.has(origin)) {
+    const isProjectPreviewOrigin = (() => {
+      if (!origin) return false;
+      try {
+        const url = new URL(origin);
+        return url.protocol === "https:" &&
+          /^[a-f0-9]+\.infuture-2027-website\.pages\.dev$/i.test(url.hostname);
+      } catch {
+        return false;
+      }
+    })();
+    if (origin && !ALLOWED_ORIGINS.has(origin) && !isProjectPreviewOrigin) {
       return json({ error: "Невалидна заявка." }, 403);
     }
     const declaredLength = Number(request.headers.get("Content-Length") || 0);

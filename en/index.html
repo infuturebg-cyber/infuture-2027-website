@@ -5,16 +5,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="INFUTURE SOLUTIONS – independent technical laboratory for diagnostics, component-level repair and functional testing of electronic, electromechanical and specialised equipment.">
+  <meta name="description" content="INFUTUREBG – technical diagnostics, component-level repair and functional testing of electronic and electromechanical equipment in Bulgaria.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="INFUTURE SOLUTIONS | Technical Lab">
-  <meta property="og:description" content="Technical diagnostics, component-level repair and functional testing.">
-  <meta property="og:url" content="https://infuturebg.com/en/">
-  <title>INFUTURE SOLUTIONS | Technical Laboratory</title>
-  <link rel="canonical" href="https://infuturebg.com/en/">
-  <link rel="alternate" hreflang="bg" href="https://infuturebg.com/">
-  <link rel="alternate" hreflang="en" href="https://infuturebg.com/en/">
-  <link rel="alternate" hreflang="x-default" href="https://infuturebg.com/">
+  <meta property="og:title" content="INFUTUREBG | IN Future Solutions – Technical Service">
+  <meta property="og:description" content="INFUTUREBG – technical diagnostics, component-level repair and functional testing of electronic and electromechanical equipment in Bulgaria.">
+  <meta property="og:url" content="https://www.infuturebg.com/en/">
+  <title>INFUTUREBG | IN Future Solutions – Technical Service</title>
+  <link rel="canonical" href="https://www.infuturebg.com/en/">
+  <link rel="alternate" hreflang="bg-BG" href="https://www.infuturebg.com/">
+  <link rel="alternate" hreflang="en" href="https://www.infuturebg.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.infuturebg.com/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,14 +22,38 @@
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"ProfessionalService",
-    "name":"INFUTURE SOLUTIONS",
-    "url":"https://infuturebg.com/en/",
-    "email":"infuturebg@gmail.com",
-    "telephone":"+359877799110",
-    "areaServed":{"@type":"Country","name":"Bulgaria"},
-    "description":"Independent technical laboratory for diagnostics and repair of electronic, electromechanical and specialised equipment."
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.infuturebg.com/#organization",
+        "name": "INFUTUREBG",
+        "alternateName": ["IN Future Solutions", "INFUTURE SOLUTIONS"],
+        "legalName": "INFUTURE EOOD",
+        "url": "https://www.infuturebg.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.infuturebg.com/assets/logo-infuturesolutions.png"
+        },
+        "email": "infuturebg@gmail.com",
+        "telephone": "+359877799110",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Bulgaria"
+        },
+        "description": "INFUTUREBG – technical diagnostics, component-level repair and functional testing of electronic and electromechanical equipment in Bulgaria."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.infuturebg.com/#website",
+        "url": "https://www.infuturebg.com/",
+        "name": "INFUTUREBG | IN Future Solutions",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://www.infuturebg.com/#organization"
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -172,7 +196,7 @@
       <label class="file-label">Photo / file (up to 8 MB)<input type="file" name="attachment" accept=".jpg,.jpeg,.png,.webp,.pdf"><small>Optional. JPG, PNG, WEBP or PDF. Maximum 8 MB.</small></label>
       <label class="consent"><input type="checkbox" name="privacy_ack" value="yes" required><span>I agree that the information provided may be used to process this enquiry.</span></label>
       <div class="hp-field" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-      <button class="button button-primary submit-button" type="submit">Submit enquiry <span>↗</span></button>
+      <button class="button button-primary submit-button" type="submit">Send <span>↗</span></button>
       <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       <small class="privacy-note">Do not send passwords, access codes or sensitive personal data.</small>
     </form>
