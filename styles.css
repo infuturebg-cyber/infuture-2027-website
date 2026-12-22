@@ -167,3 +167,6 @@ h1 em{color:var(--green-dark)}
 /* Approved logo B: footer uses the same unframed official logo */
 .footer-brand .brand-logo{display:block;width:230px;height:auto;max-height:76px;object-fit:contain;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 @media(max-width:680px){.footer-brand .brand-logo{width:190px;max-height:62px}}
+
+/* Approved logo adjustment: visibly darken the metallic logo for contrast */
+.brand-logo{filter:brightness(.72) contrast(1.04)!important}
