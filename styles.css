@@ -208,3 +208,12 @@ h1 em{color:var(--green-dark)}
   letter-spacing: .13em !important;
   line-height: 1.4;
 }
+
+
+/* Capabilities and contact labels – match the approved 20px section labels */
+.capabilities .section-kicker,
+.contact .section-kicker {
+  font-size: 20px !important;
+  letter-spacing: .13em !important;
+  line-height: 1.4 !important;
+}
