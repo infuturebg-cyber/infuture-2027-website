@@ -217,3 +217,11 @@ h1 em{color:var(--green-dark)}
   letter-spacing: .13em !important;
   line-height: 1.4 !important;
 }
+
+
+/* Work process label – match the approved 20px section labels */
+.process .section-kicker {
+  font-size: 20px !important;
+  letter-spacing: .13em !important;
+  line-height: 1.4 !important;
+}
