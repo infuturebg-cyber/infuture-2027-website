@@ -195,3 +195,7 @@ h1 em{color:var(--green-dark)}
     filter:brightness(.72) contrast(1.04)!important;
   }
 }
+
+
+/* Hero eyebrow label – match the B2B section label */
+.eyebrow{font-size:20px!important;letter-spacing:.13em!important;line-height:1.4}
