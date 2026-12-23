@@ -225,3 +225,21 @@ h1 em{color:var(--green-dark)}
   letter-spacing: .13em !important;
   line-height: 1.4 !important;
 }
+
+
+/* Hero proof points – improve readability to match the enlarged section labels */
+.hero-points div {
+  font-size: 18px !important;
+  line-height: 1.5 !important;
+}
+.hero-points b {
+  font-size: 24px !important;
+}
+@media (max-width: 680px) {
+  .hero-points div {
+    font-size: 18px !important;
+  }
+  .hero-points b {
+    font-size: 25px !important;
+  }
+}
