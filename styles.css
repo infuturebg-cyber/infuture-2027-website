@@ -199,3 +199,12 @@ h1 em{color:var(--green-dark)}
 
 /* Hero eyebrow label – match the B2B section label */
 .eyebrow{font-size:20px!important;letter-spacing:.13em!important;line-height:1.4}
+
+
+/* Approach and service section labels – match the approved B2B label */
+.approach .section-kicker,
+.services .section-kicker {
+  font-size: 20px !important;
+  letter-spacing: .13em !important;
+  line-height: 1.4;
+}
