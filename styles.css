@@ -179,7 +179,7 @@ h1 em{color:var(--green-dark)}
     height:auto!important;
     max-height:none!important;
     object-fit:contain!important;
-    filter:brightness(.52) contrast(1.12)!important;
+    filter:brightness(.40) contrast(1.16)!important;
     border:0!important;
     border-radius:0!important;
     background:transparent!important;
@@ -192,6 +192,6 @@ h1 em{color:var(--green-dark)}
     height:auto!important;
     max-height:none!important;
     object-fit:contain!important;
-    filter:brightness(.52) contrast(1.12)!important;
+    filter:brightness(.40) contrast(1.16)!important;
   }
 }
