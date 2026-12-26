@@ -22,6 +22,14 @@
       toggle.setAttribute("aria-expanded", "false");
     }));
   }
+  const fileInput = document.getElementById("attachment-en");
+  if (fileInput) {
+    const fileName = fileInput.closest(".file-picker").querySelector(".file-picker-name");
+    const chooseLabel = fileInput.closest(".file-picker").querySelector(".file-picker-button");
+    fileInput.addEventListener("change", () => {
+      fileName.textContent = fileInput.files && fileInput.files.length ? fileInput.files[0].name : "No file chosen";
+    });
+  }
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
   if (form && status) {
