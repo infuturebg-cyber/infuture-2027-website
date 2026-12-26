@@ -243,3 +243,12 @@ h1 em{color:var(--green-dark)}
     font-size: 25px !important;
   }
 }
+
+
+/* English file picker: keep the native input functional, replace browser-localized labels */
+.file-picker{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.file-input-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.file-picker-button{display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;border:1px solid #cbd5cc;border-radius:4px;background:#fff;color:#202820;font-size:15px;font-weight:600;cursor:pointer}
+.file-picker-button:hover{background:#f1f7f1}
+.file-picker-name{font-size:15px;color:#758078;font-weight:400}
+.file-input-hidden:focus-visible+.file-picker-button{outline:3px solid #168b32;outline-offset:3px}
