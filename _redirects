@@ -1,0 +1,5 @@
+# Canonical URL cleanup
+/privacy /privacy.html 301
+/en/privacy /en/privacy.html 301
+/index.html / 301
+/en/index.html /en/ 301
