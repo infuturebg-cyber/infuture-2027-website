@@ -29,3 +29,7 @@
 
 /* Match the About VOLTSMART and Contact labels to the other section headings */
 .about-copy>.kicker,.contact>.wrap>.kicker{font-size:18px!important;line-height:1.4;letter-spacing:2px;font-weight:900;color:#176b36;margin:0 0 24px;text-transform:uppercase}
+
+
+/* Correct selector: Contact label sits inside .contact-copy */
+.contact-copy>.kicker{font-size:18px!important;line-height:1.4;letter-spacing:2px;font-weight:900;color:#176b36;margin:0 0 24px;text-transform:uppercase}
