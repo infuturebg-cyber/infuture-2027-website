@@ -4,3 +4,6 @@
 
 /* Mobile header proportions: keep the complete brand descriptor inside the viewport */
 @media(max-width:680px){.nav{height:82px;gap:10px;padding-inline:0}.brand{min-width:0;max-width:calc(100% - 54px);gap:7px}.brand-mark{width:42px;height:46px;flex:0 0 42px}.brand-name{font-size:27px;letter-spacing:-1.1px;line-height:1}.brand-name small{max-width:100%;margin-top:5px;font-size:7.5px;line-height:1.25;letter-spacing:.45px;white-space:normal;overflow-wrap:anywhere}.menu{flex:0 0 44px}}
+
+/* Prevent mobile header overflow; the descriptor is intentionally omitted */
+@media(max-width:680px){.wrap{width:calc(100% - 28px);max-width:100%}.nav{width:100%;height:78px;display:flex;justify-content:space-between;gap:8px;overflow:hidden}.brand{max-width:calc(100% - 52px);min-width:0}.brand-name{font-size:29px;white-space:nowrap}.brand-mark{width:40px;height:44px;flex:0 0 40px}.brand-name small{display:none}.menu{display:block;flex:0 0 44px}.nav-phone{display:none!important}}
