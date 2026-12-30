@@ -18,4 +18,4 @@
 @media(max-width:680px){.nav nav{font-size:18px}.service-card p,.service-card li{font-size:18px}}
 
 /* Match the section eyebrow styling while preserving contrast on the dark pricing background */
-.prices>.wrap>.kicker{font-size:15px;line-height:1.4;letter-spacing:2.4px;font-weight:900;color:#75d58c;margin-bottom:20px}
+.prices>.wrap>.kicker{font-size:18px;line-height:1.4;letter-spacing:2px;font-weight:900;color:#9be4aa;margin:0 0 24px;text-transform:uppercase}
