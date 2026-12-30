@@ -100,3 +100,11 @@
 .floating-actions .floating-call{background:#168b43!important;color:#fff!important}
 .floating-actions .floating-whatsapp{background:#151a16!important;color:#fff!important}
 @media(max-width:680px){.floating-actions{left:14px!important;right:14px!important;bottom:12px!important;gap:14px!important}.floating-actions a{height:76px!important;flex:1 1 0!important;width:auto!important;min-width:0!important;padding:0 8px!important;font-size:18px!important;border-radius:22px!important}}
+
+
+/* Exact two-column bottom bar, matching the main INFUTURE mobile layout */
+.floating-actions{position:fixed!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;left:14px!important;right:14px!important;bottom:12px!important;width:auto!important;align-items:stretch!important;justify-content:initial!important;z-index:100!important}
+.floating-actions>a{display:flex!important;box-sizing:border-box!important;flex:none!important;width:100%!important;min-width:0!important;max-width:none!important;height:84px!important;min-height:84px!important;margin:0!important;padding:0 10px!important;align-items:center!important;justify-content:center!important;border:0!important;border-radius:22px!important;font:800 19px/1.2 "DM Sans",sans-serif!important;white-space:nowrap!important;box-shadow:0 4px 14px #0002!important}
+.floating-actions>a.floating-call{background:#168b43!important;color:#fff!important}
+.floating-actions>a.floating-whatsapp{background:#151a16!important;color:#fff!important}
+@media(max-width:680px){.floating-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important;left:14px!important;right:14px!important;bottom:12px!important;gap:14px!important}.floating-actions>a{height:84px!important;min-height:84px!important;font-size:18px!important;border-radius:22px!important}}
