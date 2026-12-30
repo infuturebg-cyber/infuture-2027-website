@@ -86,3 +86,9 @@
 .floating-actions .floating-whatsapp{display:flex!important;background:#1fbd5b!important;color:#fff!important}
 .floating-actions a{height:52px!important;min-width:132px!important;padding:0 18px!important;border-radius:999px!important;font-size:15px!important;font-weight:800!important}
 @media(max-width:680px){.floating-actions{left:auto!important;right:12px!important;bottom:12px!important;gap:8px!important}.floating-actions a{height:50px!important;min-width:132px!important;padding:0 16px!important;font-size:14px!important}}
+
+
+/* Correctly anchor the two floating actions as a compact pair at bottom-right */
+.floating-actions{position:fixed!important;left:auto!important;right:18px!important;bottom:18px!important;width:286px!important;display:flex!important;justify-content:flex-end!important;align-items:center!important;gap:10px!important;z-index:80!important}
+.floating-actions a{box-sizing:border-box!important;flex:0 0 138px!important;width:138px!important;min-width:138px!important;height:48px!important;margin:0!important}
+@media(max-width:680px){.floating-actions{left:auto!important;right:14px!important;bottom:16px!important;width:286px!important;gap:10px!important}.floating-actions a{flex:0 0 138px!important;width:138px!important;min-width:138px!important;height:48px!important}}
