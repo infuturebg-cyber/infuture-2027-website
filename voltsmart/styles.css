@@ -60,3 +60,8 @@
 /* Final prominent sizing for the four services directly under the footer logo */
 .footer .footer-brand .brand-name small{display:block!important;font-size:30px!important;line-height:1.35!important;letter-spacing:1.2px!important;font-weight:900!important;color:#c5d3c8!important;white-space:normal!important;max-width:900px!important}
 @media(max-width:680px){.footer .footer-brand .brand-name small{display:block!important;font-size:22px!important;line-height:1.4!important;letter-spacing:.65px!important;font-weight:900!important;max-width:calc(100vw - 95px)!important}}
+
+
+/* Enlarge the four service labels in the TOP hero, directly under the header logo */
+.hero .eyebrow{font-size:14.3px!important;line-height:1.5!important;letter-spacing:2.6px!important;font-weight:900!important}
+@media(max-width:680px){.hero .eyebrow{font-size:14.3px!important;line-height:1.5!important;letter-spacing:2.1px!important}}
