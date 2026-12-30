@@ -38,3 +38,15 @@
 /* Enlarge the four service descriptors beneath the footer logo by 30% */
 .footer-brand .brand-name small{display:block;font-size:15.6px;line-height:1.3;letter-spacing:1.3px;white-space:normal}
 @media(max-width:680px){.footer-brand .brand-name small{display:block;font-size:9.75px;line-height:1.35;letter-spacing:.6px;max-width:calc(100vw - 110px);white-space:normal}}
+
+
+/* Footer service line: clearly larger on desktop and mobile */
+.footer-brand .brand-name small{display:block!important;font-size:20px!important;line-height:1.35!important;letter-spacing:1.1px!important;white-space:normal!important;max-width:760px}
+@media(max-width:680px){.footer-brand .brand-name small{display:block!important;font-size:13px!important;line-height:1.4!important;letter-spacing:.55px!important;max-width:calc(100vw - 95px)!important}}
+
+/* Matching fixed Call and WhatsApp actions, aligned side by side */
+.floating-actions{position:fixed;right:14px;bottom:14px;z-index:50;display:flex;gap:10px;align-items:center}
+.floating-actions a{display:flex;align-items:center;justify-content:center;min-width:132px;height:52px;padding:0 18px;border-radius:999px;color:#fff;font-size:15px;font-weight:800;box-shadow:0 5px 22px #0003;white-space:nowrap}
+.floating-call{background:var(--green-dark)}
+.floating-whatsapp{position:static;background:#1fbd5b;padding:0 18px}
+@media(max-width:680px){.floating-actions{left:12px;right:12px;bottom:12px;gap:8px}.floating-actions a{flex:1;min-width:0;height:50px;padding:0 8px;font-size:14px}}
