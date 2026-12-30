@@ -92,3 +92,11 @@
 .floating-actions{position:fixed!important;left:auto!important;right:18px!important;bottom:18px!important;width:286px!important;display:flex!important;justify-content:flex-end!important;align-items:center!important;gap:10px!important;z-index:80!important}
 .floating-actions a{box-sizing:border-box!important;flex:0 0 138px!important;width:138px!important;min-width:138px!important;height:48px!important;margin:0!important}
 @media(max-width:680px){.floating-actions{left:auto!important;right:14px!important;bottom:16px!important;width:286px!important;gap:10px!important}.floating-actions a{flex:0 0 138px!important;width:138px!important;min-width:138px!important;height:48px!important}}
+
+
+/* Match the fixed bottom contact bar on the main INFUTURE site */
+.floating-actions{position:fixed!important;left:14px!important;right:14px!important;bottom:12px!important;width:auto!important;display:flex!important;justify-content:stretch!important;align-items:stretch!important;gap:14px!important;padding:0!important;z-index:90!important}
+.floating-actions a{box-sizing:border-box!important;flex:1 1 0!important;width:auto!important;min-width:0!important;height:76px!important;border:0!important;border-radius:22px!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:19px!important;font-weight:800!important;box-shadow:0 4px 14px #0002!important}
+.floating-actions .floating-call{background:#168b43!important;color:#fff!important}
+.floating-actions .floating-whatsapp{background:#151a16!important;color:#fff!important}
+@media(max-width:680px){.floating-actions{left:14px!important;right:14px!important;bottom:12px!important;gap:14px!important}.floating-actions a{height:76px!important;flex:1 1 0!important;width:auto!important;min-width:0!important;padding:0 8px!important;font-size:18px!important;border-radius:22px!important}}
