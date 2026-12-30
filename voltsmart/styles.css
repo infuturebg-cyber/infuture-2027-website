@@ -33,3 +33,8 @@
 
 /* Correct selector: Contact label sits inside .contact-copy */
 .contact-copy>.kicker{font-size:18px!important;line-height:1.4;letter-spacing:2px;font-weight:900;color:#176b36;margin:0 0 24px;text-transform:uppercase}
+
+
+/* Enlarge the four service descriptors beneath the footer logo by 30% */
+.footer-brand .brand-name small{display:block;font-size:15.6px;line-height:1.3;letter-spacing:1.3px;white-space:normal}
+@media(max-width:680px){.footer-brand .brand-name small{display:block;font-size:9.75px;line-height:1.35;letter-spacing:.6px;max-width:calc(100vw - 110px);white-space:normal}}
