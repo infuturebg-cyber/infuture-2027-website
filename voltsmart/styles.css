@@ -50,3 +50,8 @@
 .floating-call{background:var(--green-dark)}
 .floating-whatsapp{position:static;background:#1fbd5b;padding:0 18px}
 @media(max-width:680px){.floating-actions{left:12px;right:12px;bottom:12px;gap:8px}.floating-actions a{flex:1;min-width:0;height:50px;padding:0 8px;font-size:14px}}
+
+
+/* Larger service descriptors directly beneath the VOLTSMART footer logo */
+.footer-brand .brand-name small{display:block!important;font-size:26px!important;line-height:1.35!important;letter-spacing:1.1px!important;font-weight:800!important;white-space:normal!important;max-width:900px!important}
+@media(max-width:680px){.footer-brand .brand-name small{display:block!important;font-size:17px!important;line-height:1.4!important;letter-spacing:.55px!important;font-weight:800!important;max-width:calc(100vw - 95px)!important}}
