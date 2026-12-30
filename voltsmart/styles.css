@@ -116,3 +116,8 @@
 .floating-actions>a.floating-call{background:#168b43!important;color:#fff!important}
 .floating-actions>a.floating-whatsapp{background:#151a16!important;color:#fff!important}
 @media(max-width:680px){.floating-actions{left:0!important;right:0!important;bottom:0!important;width:100%!important;grid-template-columns:1fr 1fr!important;gap:8px!important;padding:8px 8px max(8px,env(safe-area-inset-bottom))!important}.floating-actions>a{height:48px!important;min-height:48px!important;font-size:16px!important;border-radius:16px!important}}
+
+
+/* Increase only the hero proof text: experience and service directions by 35% */
+.hero .proof{font-size:18.9px!important}
+.hero .proof b{font-size:31.05px!important}
