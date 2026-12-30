@@ -121,3 +121,8 @@
 /* Increase only the hero proof text: experience and service directions by 35% */
 .hero .proof{font-size:18.9px!important}
 .hero .proof b{font-size:31.05px!important}
+
+/* Language selector */
+.lang-switch{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:38px;height:36px;padding:0 10px;border:1px solid #b8d9c1;border-radius:6px;color:var(--green-dark);font-size:12px;font-weight:800;letter-spacing:.5px;background:#fff}.lang-switch:hover{background:var(--mint);border-color:var(--green)}
+@media(max-width:1000px){.lang-switch{min-width:34px;height:34px;padding:0 8px}}
+@media(max-width:680px){.lang-switch{display:none}}
