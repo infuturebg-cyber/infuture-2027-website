@@ -55,3 +55,8 @@
 /* Larger service descriptors directly beneath the VOLTSMART footer logo */
 .footer-brand .brand-name small{display:block!important;font-size:26px!important;line-height:1.35!important;letter-spacing:1.1px!important;font-weight:800!important;white-space:normal!important;max-width:900px!important}
 @media(max-width:680px){.footer-brand .brand-name small{display:block!important;font-size:17px!important;line-height:1.4!important;letter-spacing:.55px!important;font-weight:800!important;max-width:calc(100vw - 95px)!important}}
+
+
+/* Final prominent sizing for the four services directly under the footer logo */
+.footer .footer-brand .brand-name small{display:block!important;font-size:30px!important;line-height:1.35!important;letter-spacing:1.2px!important;font-weight:900!important;color:#c5d3c8!important;white-space:normal!important;max-width:900px!important}
+@media(max-width:680px){.footer .footer-brand .brand-name small{display:block!important;font-size:22px!important;line-height:1.4!important;letter-spacing:.65px!important;font-weight:900!important;max-width:calc(100vw - 95px)!important}}
