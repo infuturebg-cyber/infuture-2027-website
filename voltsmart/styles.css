@@ -19,3 +19,6 @@
 
 /* Match the section eyebrow styling while preserving contrast on the dark pricing background */
 .prices>.wrap>.kicker{font-size:18px;line-height:1.4;letter-spacing:2px;font-weight:900;color:#9be4aa;margin:0 0 24px;text-transform:uppercase}
+
+/* Make the Services, Scope and Contact section labels match the enlarged pricing label */
+.services>.wrap>.kicker,.scope>.wrap>.kicker,.contact>.wrap>.kicker{font-size:18px;line-height:1.4;letter-spacing:2px;font-weight:900;color:#176b36;margin:0 0 24px;text-transform:uppercase}
